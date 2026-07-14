@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>我的自制在线相册</title>
+    <title>凤楼选妃</title>
     <style>
         *{margin:0;padding:0;box-sizing:border-box;}
         body{background:#f5f5f5;padding:20px;}
@@ -53,28 +53,7 @@
 
     <!-- 这里用来放你的图片，后续自己增删 -->
     <div class="gallery">
-        <img src="01.jpg" onclick="openImg(this.src)">
-        <img src="02.jpg" onclick="openImg(this.src)">
-        <img src="03.jpg" onclick="openImg(this.src)">
-    </div>
-
-    <div class="preview" id="previewBox">
-        <span onclick="closeImg()">×</span>
-        <img id="showImg">
-    </div>
-
-    <script>
-        function openImg(src){
-            document.getElementById('showImg').src = src;
-            document.getElementById('previewBox').style.display = 'flex';
-        }
-        function closeImg(){
-            document.getElementById('previewBox').style.display = 'none';
-        }
-    </script>
-</body>
-</html>
-<img ssrc="IMG_0368.jpeg" onclick="openImg(this.src)">
+        <img ssrc="IMG_0368.jpeg" onclick="openImg(this.src)">
 <img ssrc="IMG_0369.jpeg" onclick="openImg(this.src)">
 <img ssrc="IMG_0370.jpeg" onclick="openImg(this.src)">
 <img ssrc="IMG_0371.jpeg" onclick="openImg(this.src)">
@@ -117,3 +96,22 @@
 <img ssrc="IMG_0408.jpeg" onclick="openImg(this.src)">
 <img ssrc="IMG_0409.jpeg" onclick="openImg(this.src)">
 <
+
+    </div>
+
+    <div class="preview" id="previewBox">
+        <span onclick="closeImg()">×</span>
+        <img id="showImg">
+    </div>
+
+    <script>
+        function openImg(src){
+            document.getElementById('showImg').src = src;
+            document.getElementById('previewBox').style.display = 'flex';
+        }
+        function closeImg(){
+            document.getElementById('previewBox').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
